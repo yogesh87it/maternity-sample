@@ -36,6 +36,741 @@
         <!-- Replace hospital name here -->
         <a href="#hero" class="logo" aria-label="{{HOSPITAL_NAME}} Home">
           <span class="logo-icon" aria-hidden="true">🌸</span>
+          <span class="logo-text">Child's Care</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul role="list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Replace phone number here -->
+        <a
+          href="tel:{{PHONE_NUMBER}}"
+          class="btn btn-outline header-cta"
+          aria-label="Call us at {{PHONE_NUMBER}}"
+        >
+          📞 9876543210
+        </a>
+
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ========== HERO ========== -->
+      <section id="hero" aria-labelledby="hero-heading">
+        <div class="hero-shapes" aria-hidden="true">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Welcome to</p>
+            <!-- Replace hospital name here -->
+            <h1 id="hero-heading">Child Care Clinic</h1>
+            <!-- Replace tagline here -->
+            <p class="hero-tagline">
+              Where Every New Life Begins with Love, Safety & Expert Care
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">Book Consultation</a>
+              <a href="#services" class="btn btn-soft">Our Services</a>
+            </div>
+            <!-- Replace phone number here -->
+            <p class="hero-phone">
+              <span aria-hidden="true">📞 9876543210</span>
+              <span
+                >24/7 Emergency:
+                <a href="tel:{{PHONE_NUMBER}}">9876543210</a></span
+              >
+            </p>
+          </div>
+          <figure class="hero-image" aria-hidden="true">
+            <!-- Replace with actual hospital/baby photo -->
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Caring environment at {{HOSPITAL_NAME}}"
+              width="520"
+              height="560"
+            />
+            <!--
+            <div class="hero-badge">
+              <strong>{{YEARS}}+</strong>
+              <span>Years of Care</span>
+            </div>
+            -->
+          </figure>
+        </div>
+      </section>
+
+      <!-- ========== STATS STRIP ========== -->
+      <section class="stats-strip" aria-label="Hospital highlights">
+        <div class="container stats-grid">
+          <div class="stat-item">
+            <strong>8000+</strong>
+            <span>Safe Deliveries</span>
+          </div>
+          <div class="stat-item">
+            <strong>20+</strong>
+            <span>Expert Doctors</span>
+          </div>
+          <div class="stat-item">
+            <strong>24/7</strong>
+            <span>Emergency Care</span>
+          </div>
+          <div class="stat-item">
+            <strong>4.9★</strong>
+            <span>Patient Rating</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ABOUT ========== -->
+      <section id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text">
+              <p class="section-label">Our Story</p>
+              <h2 id="about-heading">
+                Caring for Mothers & Babies in {{CITY}}
+              </h2>
+              <!-- Replace hospital description here -->
+              <p>
+                {{HOSPITAL_NAME}} has been the most trusted name in maternity
+                care across {{CITY}} for over {{YEARS}} years. Our hospital was
+                founded with one mission — to give every mother and newborn the
+                safest, most compassionate experience possible.
+              </p>
+              <p>
+                We combine advanced medical technology with a deeply human
+                touch, creating a warm, homelike environment where new families
+                can feel supported every step of the way.
+              </p>
+
+              <ul class="about-highlights" role="list">
+                <li>
+                  <span class="highlight-icon" aria-hidden="true">🏥</span>
+                  <div>
+                    <strong>NABH Accredited Facility</strong>
+                    <p>
+                      Meeting the highest standards of patient safety and care
+                      quality.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span class="highlight-icon" aria-hidden="true">👶</span>
+                  <div>
+                    <strong>Level III NICU</strong>
+                    <p>
+                      Equipped for premature and critically ill newborns round
+                      the clock.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span class="highlight-icon" aria-hidden="true">👩‍⚕️</span>
+                  <div>
+                    <strong>All-Women Nursing Team</strong>
+                    <p>
+                      Experienced, empathetic nurses dedicated solely to
+                      mother-baby care.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-doctors">
+              <p class="section-label">Meet Our Specialists</p>
+
+              <!-- Replace doctor details here -->
+              <article class="doctor-card">
+                <figure>
+                  <img
+                    src="https://placehold.co/200x220/fce4ec/c2185b?text=Dr.+Photo"
+                    alt="Portrait of {{DOCTOR_NAME}}"
+                    width="200"
+                    height="220"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="doctor-info">
+                  <h3>{{DOCTOR_NAME}}</h3>
+                  <p class="doctor-role">Senior Obstetrician & Gynaecologist</p>
+                  <ul aria-label="Qualifications">
+                    <li>🎓 MBBS, MS (OBG)</li>
+                    <li>🎓 Fellowship in Laparoscopic Surgery</li>
+                    <li>⏱ 18+ Years Experience</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Add more doctor cards by duplicating above -->
+              <article class="doctor-card">
+                <figure>
+                  <img
+                    src="https://placehold.co/200x220/fce4ec/c2185b?text=Dr.+Photo"
+                    alt="Portrait of {{DOCTOR_2_NAME}}"
+                    width="200"
+                    height="220"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="doctor-info">
+                  <!-- Replace second doctor details here -->
+                  <h3>{{DOCTOR_2_NAME}}</h3>
+                  <p class="doctor-role">Neonatologist & Paediatrician</p>
+                  <ul aria-label="Qualifications">
+                    <li>🎓 MBBS, MD (Paediatrics)</li>
+                    <li>🎓 Neonatology Fellowship</li>
+                    <li>⏱ 12+ Years Experience</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SERVICES ========== -->
+      <section
+        id="services"
+        aria-labelledby="services-heading"
+        class="section-alt"
+      >
+        <div class="container">
+          <p class="section-label">Departments & Services</p>
+          <h2 id="services-heading">Complete Maternity Care Under One Roof</h2>
+          <p class="section-subtitle">
+            From your first prenatal visit to post-delivery recovery — we are
+            with you at every step.
+          </p>
+
+          <div class="services-grid">
+            <article class="service-card" aria-labelledby="svc-prenatal">
+              <div class="service-icon" aria-hidden="true">🤰</div>
+              <h3 id="svc-prenatal">Prenatal Care</h3>
+              <p>
+                Regular check-ups, ultrasound scans, blood tests, and
+                personalised birth planning throughout your pregnancy journey.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-delivery">
+              <div class="service-icon" aria-hidden="true">👶</div>
+              <h3 id="svc-delivery">Safe Delivery</h3>
+              <p>
+                Normal deliveries, assisted deliveries, and C-sections performed
+                by experienced obstetricians in a fully equipped OT.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-nicu">
+              <div class="service-icon" aria-hidden="true">🏥</div>
+              <h3 id="svc-nicu">NICU Care</h3>
+              <p>
+                State-of-the-art Level III NICU for premature babies and
+                newborns requiring specialised intensive care.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-gynae">
+              <div class="service-icon" aria-hidden="true">🩺</div>
+              <h3 id="svc-gynae">Gynaecology</h3>
+              <p>
+                Treatment for PCOS, fibroids, endometriosis, menstrual
+                disorders, and minimally invasive laparoscopic surgeries.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-lactation">
+              <div class="service-icon" aria-hidden="true">🤱</div>
+              <h3 id="svc-lactation">Lactation Support</h3>
+              <p>
+                Certified lactation consultants to help new mothers establish
+                breastfeeding with confidence and comfort.
+              </p>
+            </article>
+
+            <article class="service-card" aria-labelledby="svc-postpartum">
+              <div class="service-icon" aria-hidden="true">💛</div>
+              <h3 id="svc-postpartum">Postpartum Care</h3>
+              <p>
+                Post-delivery recovery support, newborn screening, vaccination,
+                and mental wellness check-ins for new mothers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== WHY CHOOSE US ========== -->
+      <section id="why-choose-us" aria-labelledby="why-heading">
+        <div class="container">
+          <p class="section-label">Why Families Choose Us</p>
+          <h2 id="why-heading">A Place Built for You & Your Baby</h2>
+
+          <div class="why-grid">
+            <div class="why-card">
+              <span class="why-icon" aria-hidden="true">🌙</span>
+              <h3>24/7 Emergency</h3>
+              <p>
+                Round-the-clock emergency obstetric care — because babies arrive
+                on their own schedule.
+              </p>
+            </div>
+            <div class="why-card">
+              <span class="why-icon" aria-hidden="true">🛏️</span>
+              <h3>Private Rooms</h3>
+              <p>
+                Comfortable, private labour and delivery rooms with AC, attached
+                bathrooms, and family stay options.
+              </p>
+            </div>
+            <div class="why-card">
+              <span class="why-icon" aria-hidden="true">💉</span>
+              <h3>Painless Delivery</h3>
+              <p>
+                Epidural anaesthesia available for mothers who prefer a
+                pain-managed labour experience.
+              </p>
+            </div>
+            <div class="why-card">
+              <span class="why-icon" aria-hidden="true">📋</span>
+              <h3>Transparent Pricing</h3>
+              <p>
+                Clear delivery packages with no hidden charges. Cashless
+                insurance available for empanelled companies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== TESTIMONIALS ========== -->
+      <section
+        id="testimonials"
+        aria-labelledby="testimonials-heading"
+        class="section-alt"
+      >
+        <div class="container">
+          <p class="section-label">Mother's Stories</p>
+          <h2 id="testimonials-heading">Words from Our Families</h2>
+          <p class="section-subtitle">
+            Nothing means more to us than the stories of the families we've had
+            the joy of welcoming.
+          </p>
+
+          <div class="testimonials-grid">
+            <!-- Replace testimonials here -->
+            <article class="testimonial-card" aria-label="Story from Meera P.">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar" aria-hidden="true">👩</div>
+                <div>
+                  <cite class="testimonial-name">Meera P.</cite>
+                  <p class="testimonial-meta">Mother of baby Arya · {{CITY}}</p>
+                </div>
+              </div>
+              <blockquote>
+                <p>
+                  "The nurses at {{HOSPITAL_NAME}} made me feel so safe during
+                  my entire labour. {{DOCTOR_NAME}} was calm and reassuring
+                  throughout. I couldn't have asked for a better birth
+                  experience."
+                </p>
+              </blockquote>
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+            </article>
+
+            <article class="testimonial-card" aria-label="Story from Sunita R.">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar" aria-hidden="true">👩</div>
+                <div>
+                  <cite class="testimonial-name">Sunita R.</cite>
+                  <p class="testimonial-meta">Mother of twins · {{CITY}}</p>
+                </div>
+              </div>
+              <blockquote>
+                <p>
+                  "My twins were premature and spent 3 weeks in the NICU. The
+                  neonatology team was exceptional — always available to answer
+                  our questions and comfort us. Both babies are healthy now!"
+                </p>
+              </blockquote>
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+            </article>
+
+            <article class="testimonial-card" aria-label="Story from Ananya T.">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar" aria-hidden="true">👩</div>
+                <div>
+                  <cite class="testimonial-name">Ananya T.</cite>
+                  <p class="testimonial-meta">First-time mother · {{CITY}}</p>
+                </div>
+              </div>
+              <blockquote>
+                <p>
+                  "The prenatal classes, lactation support, and postnatal care
+                  were all outstanding. As a first-time mother I had so many
+                  questions and the team was always patient and helpful."
+                </p>
+              </blockquote>
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== GALLERY ========== -->
+      <section id="gallery" aria-labelledby="gallery-heading">
+        <div class="container">
+          <p class="section-label">Our Facility</p>
+          <h2 id="gallery-heading">A Warm & Safe Environment</h2>
+          <p class="section-subtitle">
+            Designed to feel less like a hospital and more like a second home.
+          </p>
+
+          <div class="gallery-grid" role="list">
+            <!-- Replace with real clinic photos -->
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=Labour+Room"
+                alt="Private labour room at {{HOSPITAL_NAME}}"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Private Labour Room</figcaption>
+            </figure>
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=NICU"
+                alt="NICU unit at {{HOSPITAL_NAME}}"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Level III NICU</figcaption>
+            </figure>
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=Reception"
+                alt="Hospital reception"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Reception & Lobby</figcaption>
+            </figure>
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=Nursery"
+                alt="Newborn nursery"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Newborn Nursery</figcaption>
+            </figure>
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=OT"
+                alt="Operation theatre"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Modern Operation Theatre</figcaption>
+            </figure>
+            <figure role="listitem">
+              <img
+                src="https://placehold.co/400x280/fce4ec/c2185b?text=Recovery+Room"
+                alt="Post delivery recovery room"
+                loading="lazy"
+                width="400"
+                height="280"
+              />
+              <figcaption>Recovery Room</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT ========== -->
+      <section
+        id="contact"
+        aria-labelledby="contact-heading"
+        class="section-alt"
+      >
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <p class="section-label">Reach Us</p>
+            <h2 id="contact-heading">Book Your Consultation</h2>
+            <p>
+              Our care team is available 24/7 for emergencies and appointments.
+              Reach us by phone, WhatsApp, or fill in the form.
+            </p>
+
+            <!-- Replace contact details here -->
+            <address>
+              <ul class="contact-details" role="list">
+                <li>
+                  <span aria-hidden="true">📍</span>
+                  <span>{{ADDRESS}}, {{CITY}}</span>
+                </li>
+                <li>
+                  <span aria-hidden="true">📞</span>
+                  <a href="tel:{{PHONE_NUMBER}}">{{PHONE_NUMBER}}</a>
+                </li>
+                <li>
+                  <span aria-hidden="true">✉️</span>
+                  <!-- Replace email here -->
+                  <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+                </li>
+                <li>
+                  <span aria-hidden="true">🕐</span>
+                  <div>
+                    <!-- Replace working hours here -->
+                    <time>OPD: Mon – Sat, 9:00 AM – 7:00 PM</time><br />
+                    <time>Emergency: 24 × 7</time>
+                  </div>
+                </li>
+              </ul>
+            </address>
+
+            <!-- Replace WhatsApp number here -->
+            <a
+              href="https://wa.me/91{{WHATSAPP_NUMBER}}?text=Hello,%20I%20would%20like%20to%20book%20a%20consultation"
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat with us on WhatsApp"
+            >
+              💬 Chat on WhatsApp
+            </a>
+
+            <!-- Replace Maps embed src with actual location -->
+            <div class="map-embed">
+              <iframe
+                title="{{HOSPITAL_NAME}} location on Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0!2d73.3!3d17.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjM!5e0!3m2!1sen!2sin!4v1234567890"
+                width="100%"
+                height="220"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Appointment Form -->
+          <div class="contact-form-wrap">
+            <form
+              class="contact-form"
+              id="appointmentForm"
+              novalidate
+              aria-label="Book consultation form"
+            >
+              <h3>Request an Appointment</h3>
+
+              <div class="form-group">
+                <label for="patientName"
+                  >Patient / Mother's Name
+                  <span aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="patientName"
+                  name="patientName"
+                  placeholder="Priya Sharma"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="patientPhone"
+                  >Phone Number <span aria-hidden="true">*</span></label
+                >
+                <input
+                  type="tel"
+                  id="patientPhone"
+                  name="patientPhone"
+                  placeholder="+91 98765 43210"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="patientEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="patientEmail"
+                  name="patientEmail"
+                  placeholder="priya@email.com"
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="department">Department</label>
+                <select id="department" name="department">
+                  <option value="">— Select Department —</option>
+                  <option value="prenatal">Prenatal / Antenatal Care</option>
+                  <option value="delivery">Delivery Planning</option>
+                  <option value="gynae">Gynaecology</option>
+                  <option value="nicu">NICU Consultation</option>
+                  <option value="lactation">Lactation Support</option>
+                  <option value="postpartum">Postpartum Care</option>
+                  <option value="other">General / Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="dueDate">Expected Due Date (if pregnant)</label>
+                <input type="date" id="dueDate" name="dueDate" />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Additional Notes</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  placeholder="Describe your concern or preferred appointment time..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Appointment Request
+              </button>
+              <p
+                class="form-note"
+                id="form-status"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <!-- Replace hospital name here -->
+          <span class="logo-text">🌸 {{HOSPITAL_NAME}}</span>
+          <p>Nurturing new life in {{CITY}} since {{YEAR}}.</p>
+          <!-- Replace address here -->
+          <address>{{ADDRESS}}, {{CITY}}</address>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <!-- Replace contact details here -->
+          <p><a href="tel:{{PHONE_NUMBER}}">{{PHONE_NUMBER}}</a></p>
+          <p><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+          <p>
+            <a
+              href="https://wa.me/91{{WHATSAPP_NUMBER}}"
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp Us</a
+            >
+          </p>
+          <p class="emergency-tag">🚨 24/7 Emergency Available</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            © <span id="currentYear"></span> {{HOSPITAL_NAME}}. All rights
+            reserved.
+          </p>
+          <p class="demo-notice">
+            ⚠️ This is a sample website created for demonstration purposes.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Replace city and hospital name in description below -->
+    <meta
+      name="description"
+      content="{{HOSPITAL_NAME}} — Trusted maternity hospital in {{CITY}} offering safe delivery, prenatal care, NICU, and women's health services with compassionate care."
+    />
+    <meta
+      name="keywords"
+      content="maternity hospital, delivery, prenatal care, gynaecology, NICU, women's health, {{CITY}}"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="{{DOCTOR_NAME}}" />
+
+    <!-- Replace with actual hospital name -->
+    <title>{{HOSPITAL_NAME}} — Maternity & Women's Care in {{CITY}}</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+    <!-- Google Fonts: Cormorant Garamond (display) + Nunito (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <!-- Replace hospital name here -->
+        <a href="#hero" class="logo" aria-label="{{HOSPITAL_NAME}} Home">
+          <span class="logo-icon" aria-hidden="true">🌸</span>
           <span class="logo-text">{{HOSPITAL_NAME}}</span>
         </a>
 
